@@ -937,7 +937,7 @@ wheels = [
 ]
 
 [[package]]
-name = "letter-classification"
+name = "fourier-image-classification"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [

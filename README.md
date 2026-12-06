@@ -1,1 +1,1 @@
-# letter-classification
+# fourier-image-classification
