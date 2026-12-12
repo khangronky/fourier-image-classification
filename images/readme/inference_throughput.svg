@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, sans-serif">
+<title id="title">Validation throughput</title>
+<desc id="desc">Images per second, based on the median time of ten passes over the validation set after three warm-ups.</desc>
+<rect width="1000" height="350" fill="#080f22"/>
+<text x="32.0" y="44.0" font-size="26" fill="#eaf2ff" font-weight="650" text-anchor="start">Inference throughput</text>
+<text x="968.0" y="43.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="end">Validation images per second  ·  batch size 128</text>
+<text x="32.0" y="101.0" font-size="19" fill="#eaf2ff" font-weight="600" text-anchor="start">Custom CNN</text>
+<rect x="278.0" y="85.0" width="574.0" height="20.0" rx="4" fill="#17243e"/>
+<rect x="278.0" y="85.0" width="574.0" height="20.0" rx="4" fill="#51e3ad"/>
+<text x="965.0" y="102.0" font-size="21" fill="#51e3ad" font-weight="650" text-anchor="end">20,838</text>
+<text x="32.0" y="153.0" font-size="19" fill="#eaf2ff" font-weight="600" text-anchor="start">MobileNetV2</text>
+<rect x="278.0" y="137.0" width="574.0" height="20.0" rx="4" fill="#17243e"/>
+<rect x="278.0" y="137.0" width="299.8" height="20.0" rx="4" fill="#b89bff"/>
+<text x="965.0" y="154.0" font-size="21" fill="#b89bff" font-weight="650" text-anchor="end">10,884</text>
+<text x="32.0" y="205.0" font-size="19" fill="#eaf2ff" font-weight="600" text-anchor="start">MobileNetV2 · ImageNet</text>
+<rect x="278.0" y="189.0" width="574.0" height="20.0" rx="4" fill="#17243e"/>
+<rect x="278.0" y="189.0" width="296.8" height="20.0" rx="4" fill="#f09bdd"/>
+<text x="965.0" y="206.0" font-size="21" fill="#f09bdd" font-weight="650" text-anchor="end">10,774</text>
+<text x="32.0" y="257.0" font-size="19" fill="#eaf2ff" font-weight="600" text-anchor="start">ResNet18</text>
+<rect x="278.0" y="241.0" width="574.0" height="20.0" rx="4" fill="#17243e"/>
+<rect x="278.0" y="241.0" width="129.2" height="20.0" rx="4" fill="#6faaff"/>
+<text x="965.0" y="258.0" font-size="21" fill="#6faaff" font-weight="650" text-anchor="end">4,691</text>
+<text x="32.0" y="309.0" font-size="19" fill="#eaf2ff" font-weight="600" text-anchor="start">ResNet18 · ImageNet</text>
+<rect x="278.0" y="293.0" width="574.0" height="20.0" rx="4" fill="#17243e"/>
+<rect x="278.0" y="293.0" width="10.5" height="20.0" rx="4" fill="#55d6e7"/>
+<text x="965.0" y="310.0" font-size="21" fill="#55d6e7" font-weight="650" text-anchor="end">382</text>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="493" viewBox="0 0 1000 493" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, sans-serif">
+<title id="title">Per-class performance on the holdout split</title>
+<desc id="desc">F1, precision, recall, and support for each of the nine classes. Class f has the lowest F1 score.</desc>
+<rect width="1000" height="493" fill="#080f22"/>
+<text x="32.0" y="44.0" font-size="26" fill="#eaf2ff" font-weight="650" text-anchor="start">Holdout performance by class</text>
+<text x="968.0" y="43.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="end">Macro F1  ·  84.61%</text>
+<text x="57.0" y="90.0" font-size="18" fill="#acbfd9" font-weight="600" text-anchor="middle">Class</text>
+<text x="132.0" y="90.0" font-size="18" fill="#acbfd9" font-weight="600" text-anchor="start">F1 score</text>
+<text x="671.0" y="90.0" font-size="18" fill="#acbfd9" font-weight="600" text-anchor="middle">Precision</text>
+<text x="808.0" y="90.0" font-size="18" fill="#acbfd9" font-weight="600" text-anchor="middle">Recall</text>
+<text x="940.0" y="90.0" font-size="18" fill="#acbfd9" font-weight="600" text-anchor="middle">Images</text>
+<path d="M32.0 106.0L968.0 106.0" fill="none" stroke="#273650" stroke-width="1"/>
+<text x="57.0" y="137.0" font-size="21" fill="#eaf2ff" font-weight="600" text-anchor="middle">a</text>
+<rect x="132.0" y="123.0" width="339.0" height="16.0" rx="4" fill="#1a2a48"/>
+<rect x="132.0" y="123.0" width="309.4" height="16.0" rx="4" fill="#51e3ad"/>
+<text x="575.0" y="137.0" font-size="19" fill="#51e3ad" font-weight="650" text-anchor="end">91.27%</text>
+<text x="671.0" y="137.0" font-size="18" fill="#eaf2ff" font-weight="500" text-anchor="middle">93.12%</text>
+<text x="808.0" y="137.0" font-size="18" fill="#eaf2ff" font-weight="500" text-anchor="middle">89.49%</text>
+<text x="940.0" y="137.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="middle">333</text>
+<text x="57.0" y="177.0" font-size="21" fill="#eaf2ff" font-weight="600" text-anchor="middle">b</text>
+<rect x="132.0" y="163.0" width="339.0" height="16.0" rx="4" fill="#1a2a48"/>
+<rect x="132.0" y="163.0" width="292.1" height="16.0" rx="4" fill="#6faaff"/>
+<text x="575.0" y="177.0" font-size="19" fill="#6faaff" font-weight="650" text-anchor="end">86.18%</text>
+<text x="671.0" y="177.0" font-size="18" fill="#eaf2ff" font-weight="500" text-anchor="middle">85.42%</text>
+<text x="808.0" y="177.0" font-size="18" fill="#eaf2ff" font-weight="500" text-anchor="middle">86.94%</text>
+<text x="940.0" y="177.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="middle">337</text>
+<text x="57.0" y="217.0" font-size="21" fill="#eaf2ff" font-weight="600" text-anchor="middle">c</text>
+<rect x="132.0" y="203.0" width="339.0" height="16.0" rx="4" fill="#1a2a48"/>
+<rect x="132.0" y="203.0" width="283.8" height="16.0" rx="4" fill="#6faaff"/>
+<text x="575.0" y="217.0" font-size="19" fill="#6faaff" font-weight="650" text-anchor="end">83.72%</text>
+<text x="671.0" y="217.0" font-size="18" fill="#eaf2ff" font-weight="500" text-anchor="middle">83.97%</text>
+<text x="808.0" y="217.0" font-size="18" fill="#eaf2ff" font-weight="500" text-anchor="middle">83.48%</text>
+<text x="940.0" y="217.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="middle">345</text>
+<text x="57.0" y="257.0" font-size="21" fill="#eaf2ff" font-weight="600" text-anchor="middle">d</text>
+<rect x="132.0" y="243.0" width="339.0" height="16.0" rx="4" fill="#1a2a48"/>
+<rect x="132.0" y="243.0" width="306.6" height="16.0" rx="4" fill="#6faaff"/>
+<text x="575.0" y="257.0" font-size="19" fill="#6faaff" font-weight="650" text-anchor="end">90.43%</text>
+<text x="671.0" y="257.0" font-size="18" fill="#eaf2ff" font-weight="500" text-anchor="middle">92.43%</text>
+<text x="808.0" y="257.0" font-size="18" fill="#eaf2ff" font-weight="500" text-anchor="middle">88.52%</text>
+<text x="940.0" y="257.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="middle">331</text>
+<text x="57.0" y="297.0" font-size="21" fill="#eaf2ff" font-weight="600" text-anchor="middle">e</text>
+<rect x="132.0" y="283.0" width="339.0" height="16.0" rx="4" fill="#1a2a48"/>
+<rect x="132.0" y="283.0" width="285.9" height="16.0" rx="4" fill="#6faaff"/>
+<text x="575.0" y="297.0" font-size="19" fill="#6faaff" font-weight="650" text-anchor="end">84.35%</text>
+<text x="671.0" y="297.0" font-size="18" fill="#eaf2ff" font-weight="500" text-anchor="middle">85.33%</text>
+<text x="808.0" y="297.0" font-size="18" fill="#eaf2ff" font-weight="500" text-anchor="middle">83.39%</text>
+<text x="940.0" y="297.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="middle">307</text>
+<text x="57.0" y="337.0" font-size="21" fill="#eaf2ff" font-weight="600" text-anchor="middle">f</text>
+<rect x="132.0" y="323.0" width="339.0" height="16.0" rx="4" fill="#1a2a48"/>
+<rect x="132.0" y="323.0" width="244.1" height="16.0" rx="4" fill="#ffad66"/>
+<text x="575.0" y="337.0" font-size="19" fill="#ffad66" font-weight="650" text-anchor="end">72.02%</text>
+<text x="671.0" y="337.0" font-size="18" fill="#ffad66" font-weight="500" text-anchor="middle">61.85%</text>
+<text x="808.0" y="337.0" font-size="18" fill="#eaf2ff" font-weight="500" text-anchor="middle">86.19%</text>
+<text x="940.0" y="337.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="middle">333</text>
+<text x="57.0" y="377.0" font-size="21" fill="#eaf2ff" font-weight="600" text-anchor="middle">g</text>
+<rect x="132.0" y="363.0" width="339.0" height="16.0" rx="4" fill="#1a2a48"/>
+<rect x="132.0" y="363.0" width="299.6" height="16.0" rx="4" fill="#6faaff"/>
+<text x="575.0" y="377.0" font-size="19" fill="#6faaff" font-weight="650" text-anchor="end">88.39%</text>
+<text x="671.0" y="377.0" font-size="18" fill="#eaf2ff" font-weight="500" text-anchor="middle">93.31%</text>
+<text x="808.0" y="377.0" font-size="18" fill="#eaf2ff" font-weight="500" text-anchor="middle">83.95%</text>
+<text x="940.0" y="377.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="middle">349</text>
+<text x="57.0" y="417.0" font-size="21" fill="#eaf2ff" font-weight="600" text-anchor="middle">h</text>
+<rect x="132.0" y="403.0" width="339.0" height="16.0" rx="4" fill="#1a2a48"/>
+<rect x="132.0" y="403.0" width="299.0" height="16.0" rx="4" fill="#6faaff"/>
+<text x="575.0" y="417.0" font-size="19" fill="#6faaff" font-weight="650" text-anchor="end">88.21%</text>
+<text x="671.0" y="417.0" font-size="18" fill="#eaf2ff" font-weight="500" text-anchor="middle">94.14%</text>
+<text x="808.0" y="417.0" font-size="18" fill="#eaf2ff" font-weight="500" text-anchor="middle">82.98%</text>
+<text x="940.0" y="417.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="middle">329</text>
+<text x="57.0" y="457.0" font-size="21" fill="#eaf2ff" font-weight="600" text-anchor="middle">k</text>
+<rect x="132.0" y="443.0" width="339.0" height="16.0" rx="4" fill="#1a2a48"/>
+<rect x="132.0" y="443.0" width="260.7" height="16.0" rx="4" fill="#ffad66"/>
+<text x="575.0" y="457.0" font-size="19" fill="#ffad66" font-weight="650" text-anchor="end">76.90%</text>
+<text x="671.0" y="457.0" font-size="18" fill="#eaf2ff" font-weight="500" text-anchor="middle">80.26%</text>
+<text x="808.0" y="457.0" font-size="18" fill="#ffad66" font-weight="500" text-anchor="middle">73.81%</text>
+<text x="940.0" y="457.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="middle">336</text>
+</svg>

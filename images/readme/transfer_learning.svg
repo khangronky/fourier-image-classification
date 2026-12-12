@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="325" viewBox="0 0 1000 325" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, sans-serif">
+<title id="title">Scratch and ImageNet configurations</title>
+<desc id="desc">Validation accuracy was higher for both scratch configurations. The two comparisons also involve preprocessing and architectural differences.</desc>
+<rect width="1000" height="325" fill="#080f22"/>
+<text x="32.0" y="44.0" font-size="26" fill="#eaf2ff" font-weight="650" text-anchor="start">Validation accuracy by training setup</text>
+<text x="968.0" y="43.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="end">Higher is better</text>
+<text x="32.0" y="97.0" font-size="21" fill="#eaf2ff" font-weight="650" text-anchor="start">ResNet18</text>
+<text x="32.0" y="126.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="start">2.64 pp gap</text>
+<text x="312.0" y="97.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="end">From scratch</text>
+<rect x="334.0" y="81.0" width="505.0" height="20.0" rx="4" fill="#1b2943"/>
+<rect x="334.0" y="81.0" width="423.0" height="20.0" rx="4" fill="#6faaff"/>
+<text x="967.0" y="98.0" font-size="21" fill="#6faaff" font-weight="650" text-anchor="end">83.77%</text>
+<text x="312.0" y="138.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="end">ImageNet</text>
+<rect x="334.0" y="122.0" width="505.0" height="20.0" rx="4" fill="#1b2943"/>
+<rect x="334.0" y="122.0" width="409.7" height="20.0" rx="4" fill="#55d6e7"/>
+<text x="967.0" y="139.0" font-size="21" fill="#55d6e7" font-weight="650" text-anchor="end">81.13%</text>
+<text x="32.0" y="218.0" font-size="21" fill="#eaf2ff" font-weight="650" text-anchor="start">MobileNetV2</text>
+<text x="32.0" y="247.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="start">1.64 pp gap</text>
+<text x="312.0" y="218.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="end">From scratch</text>
+<rect x="334.0" y="202.0" width="505.0" height="20.0" rx="4" fill="#1b2943"/>
+<rect x="334.0" y="202.0" width="412.9" height="20.0" rx="4" fill="#b89bff"/>
+<text x="967.0" y="219.0" font-size="21" fill="#b89bff" font-weight="650" text-anchor="end">81.77%</text>
+<text x="312.0" y="259.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="end">ImageNet</text>
+<rect x="334.0" y="243.0" width="505.0" height="20.0" rx="4" fill="#1b2943"/>
+<rect x="334.0" y="243.0" width="404.7" height="20.0" rx="4" fill="#f09bdd"/>
+<text x="967.0" y="260.0" font-size="21" fill="#f09bdd" font-weight="650" text-anchor="end">80.13%</text>
+<path d="M32.0 178.0L968.0 178.0" fill="none" stroke="#273650" stroke-width="1"/>
+</svg>

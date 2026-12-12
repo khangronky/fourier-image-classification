@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="616" height="34" viewBox="0 0 616 34" role="img" aria-labelledby="title" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#eef4ff">
+  <title id="title">Python 3.13, TensorFlow 2.21, Keras 3.16 and JupyterLab 4.6</title>
+  <g fill="#101b31">
+    <rect width="132" height="34" rx="6"/>
+    <rect x="142" width="174" height="34" rx="6"/>
+    <rect x="326" width="118" height="34" rx="6"/>
+    <rect x="454" width="162" height="34" rx="6"/>
+  </g>
+  <g fill="none" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M15 12l-5 5 5 5m10-10 5 5-5 5M22 9l-4 16" stroke="#7ebaff"/>
+    <path d="M162 8l8 4.5v9l-8 4.5-8-4.5v-9zM154 12.5l8 4.5 8-4.5M162 17v9" stroke="#ffb46e"/>
+    <path d="M342 11l10 6-10 6z" stroke="#ff8099"/>
+    <ellipse cx="474" cy="17" rx="10" ry="5.5" transform="rotate(-28 474 17)" stroke="#beabff"/>
+  </g>
+  <g fill="#ff8099">
+    <circle cx="342" cy="11" r="2.5"/>
+    <circle cx="342" cy="23" r="2.5"/>
+    <circle cx="352" cy="17" r="2.5"/>
+  </g>
+  <circle cx="471" cy="8" r="1.7" fill="#beabff"/>
+  <circle cx="477" cy="26" r="1.7" fill="#beabff"/>
+  <text x="38" y="22">Python <tspan fill="#7ebaff">3.13</tspan></text>
+  <text x="181" y="22">TensorFlow <tspan fill="#ffb46e">2.21</tspan></text>
+  <text x="363" y="22">Keras <tspan fill="#ff8099">3.16</tspan></text>
+  <text x="494" y="22">JupyterLab <tspan fill="#beabff">4.6</tspan></text>
+</svg>

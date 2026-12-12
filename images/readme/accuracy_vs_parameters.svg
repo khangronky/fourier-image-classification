@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="438" viewBox="0 0 1000 438" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, sans-serif">
+<title id="title">Validation accuracy by model size</title>
+<desc id="desc">The custom CNN has the highest validation accuracy at 84.80% and the fewest parameters at 140,585. Parameter counts use a logarithmic scale.</desc>
+<rect width="1000" height="438" fill="#080f22"/>
+<text x="32.0" y="44.0" font-size="26" fill="#eaf2ff" font-weight="650" text-anchor="start">Validation accuracy by model size</text>
+<text x="968.0" y="43.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="end">Five reloaded checkpoints</text>
+<path d="M96.0 343.0L950.0 343.0" fill="none" stroke="#273650" stroke-width="1"/>
+<text x="78.0" y="349.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="end">80%</text>
+<path d="M96.0 296.0L950.0 296.0" fill="none" stroke="#273650" stroke-width="1"/>
+<text x="78.0" y="302.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="end">81%</text>
+<path d="M96.0 249.0L950.0 249.0" fill="none" stroke="#273650" stroke-width="1"/>
+<text x="78.0" y="255.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="end">82%</text>
+<path d="M96.0 202.0L950.0 202.0" fill="none" stroke="#273650" stroke-width="1"/>
+<text x="78.0" y="208.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="end">83%</text>
+<path d="M96.0 155.0L950.0 155.0" fill="none" stroke="#273650" stroke-width="1"/>
+<text x="78.0" y="161.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="end">84%</text>
+<path d="M96.0 108.0L950.0 108.0" fill="none" stroke="#273650" stroke-width="1"/>
+<text x="78.0" y="114.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="end">85%</text>
+<path d="M102.0 85.0L102.0 361.0" fill="none" stroke="#273650" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="102.0" y="384.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="middle">100k</text>
+<path d="M281.9 85.0L281.9 361.0" fill="none" stroke="#273650" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="281.9" y="384.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="middle">300k</text>
+<path d="M479.0 85.0L479.0 361.0" fill="none" stroke="#273650" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="479.0" y="384.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="middle">1M</text>
+<path d="M658.9 85.0L658.9 361.0" fill="none" stroke="#273650" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="658.9" y="384.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="middle">3M</text>
+<path d="M856.0 85.0L856.0 361.0" fill="none" stroke="#273650" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="856.0" y="384.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="middle">10M</text>
+<text x="523.0" y="417.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="middle">Total parameters  ·  log scale</text>
+<circle cx="157.8" cy="117.4" r="18" fill="#143932" stroke="#225947" stroke-width="1.5"/>
+<circle cx="157.8" cy="117.4" r="10" fill="#51e3ad" stroke="#080f22" stroke-width="2"/>
+<text stroke="#080f22" stroke-width="4" paint-order="stroke" x="185.8" y="113.4" font-size="20" fill="#51e3ad" font-weight="650" text-anchor="start">Custom CNN</text>
+<text x="185.8" y="136.4" font-size="18" fill="#eaf2ff" font-weight="500" text-anchor="start">84.80%</text>
+<circle cx="874.3" cy="165.8" r="10" fill="#6faaff" stroke="#080f22" stroke-width="2"/>
+<text stroke="#080f22" stroke-width="4" paint-order="stroke" x="846.3" y="161.8" font-size="20" fill="#6faaff" font-weight="650" text-anchor="end">ResNet18</text>
+<text x="846.3" y="184.8" font-size="18" fill="#eaf2ff" font-weight="500" text-anchor="end">83.77%</text>
+<circle cx="613.1" cy="259.8" r="10" fill="#b89bff" stroke="#080f22" stroke-width="2"/>
+<text stroke="#080f22" stroke-width="4" paint-order="stroke" x="585.1" y="255.8" font-size="20" fill="#b89bff" font-weight="650" text-anchor="end">MobileNetV2</text>
+<text x="585.1" y="278.8" font-size="18" fill="#eaf2ff" font-weight="500" text-anchor="end">81.77%</text>
+<circle cx="874.4" cy="289.9" r="8" fill="#080f22" stroke="#55d6e7" stroke-width="3.5"/>
+<text stroke="#080f22" stroke-width="4" paint-order="stroke" x="846.4" y="285.9" font-size="20" fill="#55d6e7" font-weight="650" text-anchor="end">ResNet18 · ImageNet</text>
+<text x="846.4" y="308.9" font-size="18" fill="#eaf2ff" font-weight="500" text-anchor="end">81.13%</text>
+<circle cx="613.2" cy="336.9" r="8" fill="#080f22" stroke="#f09bdd" stroke-width="3.5"/>
+<text stroke="#080f22" stroke-width="4" paint-order="stroke" x="585.2" y="332.9" font-size="20" fill="#f09bdd" font-weight="650" text-anchor="end">MobileNetV2 · ImageNet</text>
+<text x="585.2" y="355.9" font-size="18" fill="#eaf2ff" font-weight="500" text-anchor="end">80.13%</text>
+</svg>

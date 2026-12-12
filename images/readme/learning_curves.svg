@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, sans-serif">
+<title id="title">Validation metrics over training</title>
+<desc id="desc">Accuracy and cross-entropy for five training runs. The two ImageNet runs switch to fine-tuning after epoch 20. Loss uses a log scale.</desc>
+<rect width="1000" height="470" fill="#080f22"/>
+<path d="M32.0 36.0L56.0 36.0" fill="none" stroke="#51e3ad" stroke-width="3.5"/>
+<text x="64.0" y="42.0" font-size="18" fill="#eaf2ff" font-weight="550" text-anchor="start">Custom CNN</text>
+<path d="M205.0 36.0L229.0 36.0" fill="none" stroke="#6faaff" stroke-width="3.5"/>
+<text x="237.0" y="42.0" font-size="18" fill="#eaf2ff" font-weight="550" text-anchor="start">ResNet18</text>
+<path d="M352.0 36.0L376.0 36.0" fill="none" stroke="#b89bff" stroke-width="3.5"/>
+<text x="384.0" y="42.0" font-size="18" fill="#eaf2ff" font-weight="550" text-anchor="start">MobileNetV2</text>
+<path d="M540.0 36.0L564.0 36.0" fill="none" stroke="#55d6e7" stroke-width="3.5" stroke-dasharray="6 4"/>
+<text x="572.0" y="42.0" font-size="18" fill="#eaf2ff" font-weight="550" text-anchor="start">ResNet18 (IN)</text>
+<path d="M754.0 36.0L778.0 36.0" fill="none" stroke="#f09bdd" stroke-width="3.5" stroke-dasharray="6 4"/>
+<text x="786.0" y="42.0" font-size="18" fill="#eaf2ff" font-weight="550" text-anchor="start">MobileNetV2 (IN)</text>
+<path d="M32.0 70.0L968.0 70.0" fill="none" stroke="#273650" stroke-width="1"/>
+<text x="35.0" y="111.0" font-size="23" fill="#eaf2ff" font-weight="650" text-anchor="start">Validation accuracy</text>
+<path d="M83.0 354.8L469.0 354.8" fill="none" stroke="#273650" stroke-width="1"/>
+<text x="71.0" y="359.8" font-size="16" fill="#acbfd9" font-weight="500" text-anchor="end">10%</text>
+<path d="M83.0 302.3L469.0 302.3" fill="none" stroke="#273650" stroke-width="1"/>
+<text x="71.0" y="307.3" font-size="16" fill="#acbfd9" font-weight="500" text-anchor="end">30%</text>
+<path d="M83.0 249.9L469.0 249.9" fill="none" stroke="#273650" stroke-width="1"/>
+<text x="71.0" y="254.9" font-size="16" fill="#acbfd9" font-weight="500" text-anchor="end">50%</text>
+<path d="M83.0 197.4L469.0 197.4" fill="none" stroke="#273650" stroke-width="1"/>
+<text x="71.0" y="202.4" font-size="16" fill="#acbfd9" font-weight="500" text-anchor="end">70%</text>
+<path d="M83.0 145.0L469.0 145.0" fill="none" stroke="#273650" stroke-width="1"/>
+<text x="71.0" y="150.0" font-size="16" fill="#acbfd9" font-weight="500" text-anchor="end">90%</text>
+<text x="83.0" y="390.0" font-size="16" fill="#acbfd9" font-weight="500" text-anchor="middle">1</text>
+<text x="141.9" y="390.0" font-size="16" fill="#acbfd9" font-weight="500" text-anchor="middle">10</text>
+<text x="207.3" y="390.0" font-size="16" fill="#acbfd9" font-weight="500" text-anchor="middle">20</text>
+<text x="272.7" y="390.0" font-size="16" fill="#acbfd9" font-weight="500" text-anchor="middle">30</text>
+<text x="338.2" y="390.0" font-size="16" fill="#acbfd9" font-weight="500" text-anchor="middle">40</text>
+<text x="403.6" y="390.0" font-size="16" fill="#acbfd9" font-weight="500" text-anchor="middle">50</text>
+<text x="469.0" y="390.0" font-size="16" fill="#acbfd9" font-weight="500" text-anchor="middle">60</text>
+<path d="M210.6 140.0L210.6 363.0" fill="none" stroke="#8795ae" stroke-width="1.4" stroke-dasharray="4 5"/>
+<polyline points="83.0,260.0 89.5,250.5 96.1,241.7 102.6,240.3 109.2,236.2 115.7,234.7 122.3,234.9 128.8,232.9 135.3,231.8 141.9,231.1 148.4,229.5 155.0,229.3 161.5,230.1 168.1,228.4 174.6,227.4 181.1,227.9 187.7,227.3 194.2,226.1 200.8,226.8 207.3,226.4 213.8,210.8 220.4,205.0 226.9,199.0 233.5,197.6 240.0,194.4 246.6,192.7 253.1,190.3 259.6,188.6 266.2,186.9 272.7,184.9 279.3,183.3 285.8,182.4 292.4,182.1 298.9,181.0 305.4,178.8 312.0,179.0 318.5,177.4 325.1,177.0 331.6,176.2 338.2,174.9 344.7,174.3 351.2,175.4 357.8,173.7 364.3,174.4 370.9,173.3 377.4,172.9 383.9,173.2 390.5,171.7 397.0,171.0 403.6,171.9 410.1,171.0 416.7,171.1 423.2,169.6 429.7,170.0 436.3,168.4 442.8,168.5 449.4,167.3 455.9,168.6 462.5,168.1 469.0,167.9" stroke="#55d6e7" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="6 4"/>
+<circle cx="462.5" cy="168.1" r="4.7" fill="#55d6e7" stroke="#080f22" stroke-width="1.4"/>
+<polyline points="83.0,256.8 89.5,251.1 96.1,248.3 102.6,245.2 109.2,245.5 115.7,245.3 122.3,243.7 128.8,243.8 135.3,243.2 141.9,242.4 148.4,242.4 155.0,244.5 161.5,242.2 168.1,246.6 174.6,243.4 181.1,241.6 187.7,244.5 194.2,243.8 200.8,241.2 207.3,240.9 213.8,221.1 220.4,209.2 226.9,201.5 233.5,195.1 240.0,192.3 246.6,190.3 253.1,185.6 259.6,184.7 266.2,183.0 272.7,181.2 279.3,183.0 285.8,180.3 292.4,177.0 298.9,177.4 305.4,179.3 312.0,175.9 318.5,177.7 325.1,176.3 331.6,174.6 338.2,173.8 344.7,173.9 351.2,173.1 357.8,174.5 364.3,174.5 370.9,172.5 377.4,174.3 383.9,172.9 390.5,173.7 397.0,172.0 403.6,172.4 410.1,171.7 416.7,171.0 423.2,170.1 429.7,169.9 436.3,171.0 442.8,168.8 449.4,172.4 455.9,170.3 462.5,169.6 469.0,169.2" stroke="#f09bdd" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="6 4"/>
+<circle cx="416.7" cy="171.0" r="4.7" fill="#f09bdd" stroke="#080f22" stroke-width="1.4"/>
+<polyline points="83.0,352.0 89.5,351.5 96.1,351.9 102.6,211.9 109.2,192.3 115.7,189.1 122.3,189.0 128.8,182.2 135.3,178.4 141.9,179.2 148.4,174.5 155.0,179.1 161.5,179.7 168.1,174.4 174.6,171.5 181.1,171.0 187.7,176.7 194.2,173.0 200.8,173.0 207.3,172.3 213.8,170.1 220.4,166.5 226.9,166.4 233.5,166.8 240.0,168.0 246.6,167.6 253.1,166.3 259.6,166.5 266.2,165.2 272.7,164.7 279.3,166.5 285.8,165.5" stroke="#b89bff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="220.4" cy="166.5" r="4.7" fill="#b89bff" stroke="#080f22" stroke-width="1.4"/>
+<polyline points="83.0,351.9 89.5,348.8 96.1,191.1 102.6,171.7 109.2,196.0 115.7,172.1 122.3,170.7 128.8,169.6 135.3,168.9 141.9,169.1 148.4,168.9 155.0,166.7 161.5,163.5 168.1,161.3 174.6,160.5 181.1,160.6 187.7,164.5 194.2,162.6 200.8,162.9 207.3,159.8 213.8,160.9 220.4,161.3 226.9,161.6 233.5,162.6" stroke="#6faaff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="168.1" cy="161.3" r="4.7" fill="#6faaff" stroke="#080f22" stroke-width="1.4"/>
+<polyline points="83.0,351.9 89.5,343.7 96.1,308.9 102.6,225.4 109.2,206.5 115.7,238.3 122.3,194.8 128.8,179.1 135.3,213.0 141.9,178.5 148.4,171.0 155.0,196.5 161.5,177.2 168.1,171.7 174.6,229.2 181.1,169.1 187.7,207.9 194.2,175.7 200.8,185.7 207.3,193.1 213.8,194.4 220.4,176.6 226.9,169.8 233.5,182.5 240.0,167.5 246.6,168.1 253.1,163.9 259.6,181.2 266.2,160.7 272.7,177.3 279.3,166.8 285.8,163.1 292.4,165.1 298.9,163.7 305.4,161.1 312.0,160.2 318.5,160.7 325.1,171.7 331.6,161.3 338.2,161.0 344.7,164.7 351.2,159.3 357.8,159.7 364.3,163.0 370.9,159.9 377.4,168.4 383.9,161.4 390.5,159.6 397.0,161.3 403.6,159.0 410.1,160.3 416.7,157.9 423.2,160.0 429.7,161.5 436.3,163.1 442.8,159.7 449.4,158.7 455.9,159.5 462.5,158.7 469.0,158.1" stroke="#51e3ad" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="462.5" cy="158.7" r="4.7" fill="#51e3ad" stroke="#080f22" stroke-width="1.4"/>
+<text x="529.0" y="111.0" font-size="23" fill="#eaf2ff" font-weight="650" text-anchor="start">Validation loss  ·  log scale</text>
+<path d="M577.0 352.0L963.0 352.0" fill="none" stroke="#273650" stroke-width="1"/>
+<text x="565.0" y="357.0" font-size="16" fill="#acbfd9" font-weight="500" text-anchor="end">0.4</text>
+<path d="M577.0 310.3L963.0 310.3" fill="none" stroke="#273650" stroke-width="1"/>
+<text x="565.0" y="315.3" font-size="16" fill="#acbfd9" font-weight="500" text-anchor="end">0.8</text>
+<path d="M577.0 268.6L963.0 268.6" fill="none" stroke="#273650" stroke-width="1"/>
+<text x="565.0" y="273.6" font-size="16" fill="#acbfd9" font-weight="500" text-anchor="end">1.6</text>
+<path d="M577.0 226.9L963.0 226.9" fill="none" stroke="#273650" stroke-width="1"/>
+<text x="565.0" y="231.9" font-size="16" fill="#acbfd9" font-weight="500" text-anchor="end">3.2</text>
+<path d="M577.0 185.3L963.0 185.3" fill="none" stroke="#273650" stroke-width="1"/>
+<text x="565.0" y="190.3" font-size="16" fill="#acbfd9" font-weight="500" text-anchor="end">6.4</text>
+<path d="M577.0 147.5L963.0 147.5" fill="none" stroke="#273650" stroke-width="1"/>
+<text x="565.0" y="152.5" font-size="16" fill="#acbfd9" font-weight="500" text-anchor="end">12</text>
+<text x="577.0" y="390.0" font-size="16" fill="#acbfd9" font-weight="500" text-anchor="middle">1</text>
+<text x="635.9" y="390.0" font-size="16" fill="#acbfd9" font-weight="500" text-anchor="middle">10</text>
+<text x="701.3" y="390.0" font-size="16" fill="#acbfd9" font-weight="500" text-anchor="middle">20</text>
+<text x="766.7" y="390.0" font-size="16" fill="#acbfd9" font-weight="500" text-anchor="middle">30</text>
+<text x="832.2" y="390.0" font-size="16" fill="#acbfd9" font-weight="500" text-anchor="middle">40</text>
+<text x="897.6" y="390.0" font-size="16" fill="#acbfd9" font-weight="500" text-anchor="middle">50</text>
+<text x="963.0" y="390.0" font-size="16" fill="#acbfd9" font-weight="500" text-anchor="middle">60</text>
+<path d="M704.6 140.0L704.6 363.0" fill="none" stroke="#8795ae" stroke-width="1.4" stroke-dasharray="4 5"/>
+<polyline points="577.0,265.4 583.5,271.3 590.1,274.8 596.6,276.8 603.2,278.5 609.7,278.9 616.3,279.8 622.8,280.7 629.3,281.4 635.9,282.0 642.4,282.7 649.0,283.0 655.5,283.2 662.1,283.8 668.6,283.9 675.1,283.9 681.7,284.2 688.2,284.6 694.8,284.9 701.3,284.8 707.8,295.2 714.4,299.0 720.9,303.0 727.5,306.0 734.0,308.3 740.6,310.4 747.1,311.8 753.6,313.9 760.2,315.9 766.7,317.0 773.3,318.4 779.8,319.0 786.4,319.9 792.9,321.3 799.4,323.0 806.0,323.9 812.5,324.7 819.1,325.9 825.6,326.0 832.2,327.1 838.7,328.3 845.2,328.6 851.8,329.8 858.3,329.1 864.9,330.6 871.4,331.7 877.9,331.8 884.5,332.8 891.0,332.7 897.6,333.2 904.1,333.7 910.7,333.8 917.2,335.2 923.7,335.4 930.3,335.6 936.8,335.8 943.4,336.3 949.9,335.8 956.5,337.0 963.0,336.8" stroke="#55d6e7" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="6 4"/>
+<circle cx="956.5" cy="337.0" r="4.7" fill="#55d6e7" stroke="#080f22" stroke-width="1.4"/>
+<polyline points="577.0,271.6 583.5,273.8 590.1,275.0 596.6,275.3 603.2,275.8 609.7,276.6 616.3,276.4 622.8,276.6 629.3,277.2 635.9,276.1 642.4,276.9 649.0,276.0 655.5,277.3 662.1,275.3 668.6,276.8 675.1,277.3 681.7,276.9 688.2,276.5 694.8,277.6 701.3,277.8 707.8,290.4 714.4,297.0 720.9,302.4 727.5,307.8 734.0,310.4 740.6,312.3 747.1,315.3 753.6,316.3 760.2,318.5 766.7,318.8 773.3,318.3 779.8,320.3 786.4,321.3 792.9,323.2 799.4,321.5 806.0,324.8 812.5,323.0 819.1,325.0 825.6,323.9 832.2,323.6 838.7,326.2 845.2,324.9 851.8,324.2 858.3,326.0 864.9,327.4 871.4,324.8 877.9,326.1 884.5,326.8 891.0,327.7 897.6,326.5 904.1,328.4 910.7,329.9 917.2,329.6 923.7,329.5 930.3,327.1 936.8,327.9 943.4,328.0 949.9,328.8 956.5,327.5 963.0,328.5" stroke="#f09bdd" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="6 4"/>
+<circle cx="910.7" cy="329.9" r="4.7" fill="#f09bdd" stroke="#080f22" stroke-width="1.4"/>
+<polyline points="577.0,247.8 583.5,247.1 590.1,245.9 596.6,294.6 603.2,310.4 609.7,313.8 616.3,310.2 622.8,318.5 629.3,321.0 635.9,321.4 642.4,326.4 649.0,319.9 655.5,317.9 662.1,327.2 668.6,329.5 675.1,330.5 681.7,317.4 688.2,327.1 694.8,326.6 701.3,326.1 707.8,328.1 714.4,335.6 720.9,335.4 727.5,331.9 734.0,331.7 740.6,331.0 747.1,332.0 753.6,334.6 760.2,334.0 766.7,331.8 773.3,328.2 779.8,330.4" stroke="#b89bff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="714.4" cy="335.6" r="4.7" fill="#b89bff" stroke="#080f22" stroke-width="1.4"/>
+<polyline points="577.0,149.8 583.5,206.7 590.1,306.8 596.6,333.4 603.2,305.1 609.7,328.1 616.3,332.7 622.8,333.8 629.3,325.7 635.9,331.1 642.4,330.5 649.0,331.8 655.5,329.7 662.1,342.1 668.6,339.7 675.1,335.2 681.7,329.5 688.2,319.8 694.8,320.3 701.3,330.1 707.8,321.7 714.4,315.8 720.9,317.1 727.5,306.8" stroke="#6faaff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="662.1" cy="342.1" r="4.7" fill="#6faaff" stroke="#080f22" stroke-width="1.4"/>
+<polyline points="577.0,245.7 583.5,243.4 590.1,255.5 596.6,289.2 603.2,298.4 609.7,276.6 616.3,307.5 622.8,321.9 629.3,291.4 635.9,323.7 642.4,332.3 649.0,304.9 655.5,323.8 662.1,332.2 668.6,277.2 675.1,332.5 681.7,297.8 688.2,324.5 694.8,314.6 701.3,303.3 707.8,308.1 714.4,324.6 720.9,333.9 727.5,320.6 734.0,335.9 740.6,334.9 747.1,340.7 753.6,318.5 760.2,345.9 766.7,323.6 773.3,336.5 779.8,341.4 786.4,339.2 792.9,340.2 799.4,346.4 806.0,346.2 812.5,347.9 819.1,329.4 825.6,346.1 832.2,345.3 838.7,338.5 845.2,348.0 851.8,347.4 858.3,342.9 864.9,347.4 871.4,334.5 877.9,342.0 884.5,347.4 891.0,343.9 897.6,348.3 904.1,345.9 910.7,349.1 917.2,348.0 923.7,344.6 930.3,342.8 936.8,348.1 943.4,348.5 949.9,349.0 956.5,349.2 963.0,348.8" stroke="#51e3ad" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="956.5" cy="349.2" r="4.7" fill="#51e3ad" stroke="#080f22" stroke-width="1.4"/>
+<path d="M32.0 413.0L968.0 413.0" fill="none" stroke="#273650" stroke-width="1"/>
+<text x="32.0" y="447.0" font-size="18" fill="#eaf2ff" font-weight="600" text-anchor="start">Epochs 1–60</text>
+<text x="180.0" y="447.0" font-size="18" fill="#acbfd9" font-weight="400" text-anchor="start">IN = ImageNet  ·  Fine-tuning starts at epoch 21</text>
+<circle cx="692.0" cy="441.0" r="5" fill="#eaf2ff" stroke="#080f22" stroke-width="2"/>
+<text x="706.0" y="447.0" font-size="18" fill="#acbfd9" font-weight="400" text-anchor="start">Lowest validation loss</text>
+</svg>

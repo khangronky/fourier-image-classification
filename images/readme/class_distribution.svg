@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="308" viewBox="0 0 1000 308" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, sans-serif">
+<title id="title">Class distribution</title>
+<desc id="desc">Counts for all 30,000 examples. Class e has the fewest and class g has the most.</desc>
+<rect width="1000" height="308" fill="#080f22"/>
+<text x="32.0" y="44.0" font-size="26" fill="#eaf2ff" font-weight="650" text-anchor="start">Images per class</text>
+<text x="968.0" y="43.0" font-size="18" fill="#acbfd9" font-weight="500" text-anchor="end">30,000 images</text>
+<rect x="52.0" y="110.8" width="64.0" height="136.2" rx="4" fill="#538de9"/>
+<text x="84.0" y="98.8" font-size="19" fill="#eaf2ff" font-weight="600" text-anchor="middle">3,334</text>
+<text x="84.0" y="280.0" font-size="23" fill="#acbfd9" font-weight="600" text-anchor="middle">a</text>
+<rect x="156.0" y="109.5" width="64.0" height="137.5" rx="4" fill="#538de9"/>
+<text x="188.0" y="97.5" font-size="19" fill="#eaf2ff" font-weight="600" text-anchor="middle">3,366</text>
+<text x="188.0" y="280.0" font-size="23" fill="#acbfd9" font-weight="600" text-anchor="middle">b</text>
+<rect x="260.0" y="106.2" width="64.0" height="140.8" rx="4" fill="#538de9"/>
+<text x="292.0" y="94.2" font-size="19" fill="#eaf2ff" font-weight="600" text-anchor="middle">3,446</text>
+<text x="292.0" y="280.0" font-size="23" fill="#acbfd9" font-weight="600" text-anchor="middle">c</text>
+<rect x="364.0" y="111.8" width="64.0" height="135.2" rx="4" fill="#538de9"/>
+<text x="396.0" y="99.8" font-size="19" fill="#eaf2ff" font-weight="600" text-anchor="middle">3,309</text>
+<text x="396.0" y="280.0" font-size="23" fill="#acbfd9" font-weight="600" text-anchor="middle">d</text>
+<rect x="468.0" y="121.7" width="64.0" height="125.3" rx="4" fill="#9fbcff"/>
+<text x="500.0" y="109.7" font-size="19" fill="#eaf2ff" font-weight="600" text-anchor="middle">3,066</text>
+<text x="500.0" y="280.0" font-size="23" fill="#acbfd9" font-weight="600" text-anchor="middle">e</text>
+<rect x="572.0" y="110.9" width="64.0" height="136.1" rx="4" fill="#538de9"/>
+<text x="604.0" y="98.9" font-size="19" fill="#eaf2ff" font-weight="600" text-anchor="middle">3,331</text>
+<text x="604.0" y="280.0" font-size="23" fill="#acbfd9" font-weight="600" text-anchor="middle">f</text>
+<rect x="676.0" y="104.3" width="64.0" height="142.7" rx="4" fill="#9fbcff"/>
+<text x="708.0" y="92.3" font-size="19" fill="#eaf2ff" font-weight="600" text-anchor="middle">3,492</text>
+<text x="708.0" y="280.0" font-size="23" fill="#acbfd9" font-weight="600" text-anchor="middle">g</text>
+<rect x="780.0" y="112.5" width="64.0" height="134.5" rx="4" fill="#538de9"/>
+<text x="812.0" y="100.5" font-size="19" fill="#eaf2ff" font-weight="600" text-anchor="middle">3,293</text>
+<text x="812.0" y="280.0" font-size="23" fill="#acbfd9" font-weight="600" text-anchor="middle">h</text>
+<rect x="884.0" y="109.6" width="64.0" height="137.4" rx="4" fill="#538de9"/>
+<text x="916.0" y="97.6" font-size="19" fill="#eaf2ff" font-weight="600" text-anchor="middle">3,363</text>
+<text x="916.0" y="280.0" font-size="23" fill="#acbfd9" font-weight="600" text-anchor="middle">k</text>
+<path d="M32.0 247.0L968.0 247.0" fill="none" stroke="#273650" stroke-width="2"/>
+</svg>
