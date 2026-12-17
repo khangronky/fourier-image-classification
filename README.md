@@ -207,8 +207,8 @@ The CNN also predicted `f` for 25 images labelled `g` and 20 labelled `e`. That 
 Use Git and [uv](https://docs.astral.sh/uv/). The repository includes the dataset, [Python 3.13 project settings](pyproject.toml) and a [dependency lockfile](uv.lock).
 
 ```bash
-git clone https://github.com/khangronky/letter-classification.git
-cd letter-classification
+git clone https://github.com/khangronky/fourier-image-classification.git
+cd fourier-image-classification
 uv sync --locked
 uv run --locked jupyter lab
 ```
